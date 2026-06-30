@@ -1,0 +1,39 @@
+Candidate: JOHN DOE
+Email: john.doe@gmail.com
+Phone: 9876543210
+Location: Chennai, Tamil Nadu, India
+Skills: Python, Java, SQL, Docker
+Experience: 4 years
+LinkedIn: linkedin.com/in/johndoe
+
+----------------------------------------
+
+Candidate: Sarah Johnson
+Email: sarah.j@gmail.com
+Location: Seattle, Washington, USA
+Skills: Python, Machine Learning, TensorFlow, SQL
+Experience: 6 years
+
+----------------------------------------
+
+Candidate: Rahul Sharma
+Phone: +91-9876543210
+Location: Bengaluru, Karnataka, India
+Skills: Java, Spring Boot, Docker, Kubernetes
+Experience: 5 years
+
+----------------------------------------
+
+Candidate: Emily Davis
+Email: emily.davis@amazon.com
+Phone: +44 7700900111
+Skills: Product Strategy, Agile, Scrum
+Experience: 8 years
+
+----------------------------------------
+
+Candidate: Michael Brown
+Email: michael.brown@gmail.com
+Location: Hyderabad, Telangana, India
+Skills: AWS, Azure, Docker, Terraform
+Experience: 7 years

@@ -1,0 +1,34 @@
+{
+    "fields": [
+        {
+            "path": "full_name",
+            "from": "full_name",
+            "type": "string",
+            "required": true
+        },
+        {
+            "path": "email",
+            "from": "emails[0]",
+            "type": "string",
+            "required": true
+        },
+        {
+            "path": "phone",
+            "from": "phones[0]",
+            "type": "string"
+        },
+        {
+            "path": "experience",
+            "from": "years_experience",
+            "type": "number"
+        },
+        {
+            "path": "skills",
+            "from": "skills[].name",
+            "type": "string[]"
+        }
+    ],
+    "include_confidence": false,
+    "include_provenance": false,
+    "on_missing": "null"
+}

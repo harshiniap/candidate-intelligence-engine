@@ -1,0 +1,31 @@
+{
+    "project": {
+        "name": "Candidate Intelligence Engine",
+        "version": "1.0.0"
+    },
+
+    "similarity": {
+        "threshold": 0.80,
+
+        "weights": {
+            "email": 0.50,
+            "phone": 0.20,
+            "name": 0.15,
+            "skills": 0.10,
+            "location": 0.05
+        }
+    },
+
+    "normalization": {
+        "default_country_code": "+91"
+    },
+
+    "export": {
+        "json": true,
+        "csv": true,
+
+        "json_output": "data/output/merged_profiles.json",
+
+        "csv_output": "data/output/merged_profiles.csv"
+    }
+}

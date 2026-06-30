@@ -1,0 +1,6 @@
+candidate_id,name,email,phone,current_company,title
+C001,John Doe,john.doe@gmail.com,+91 9876543210,Google,Software Engineer
+C002,Sarah Johnson,sarah.j@gmail.com,+1 4155551212,Microsoft,Data Scientist
+C003,Rahul Sharma,rahul@gmail.com,9876543210,TCS,Backend Developer
+C004,Emily Davis,,+44 7700900111,Amazon,Product Manager
+C005,Michael Brown,michael.brown@gmail.com,,Infosys,Cloud Engineer

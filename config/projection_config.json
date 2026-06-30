@@ -1,0 +1,14 @@
+{
+    "candidateId": "candidate_id",
+    "candidateName": "full_name",
+    "emails": "emails",
+    "phones": "phones",
+    "city": "location.city",
+    "region": "location.region",
+    "country": "location.country",
+    "linkedin": "links.linkedin",
+    "headline": "headline",
+    "experienceYears": "years_experience",
+    "skills": "skills",
+    "confidence": "overall_confidence"
+}
